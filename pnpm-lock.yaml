@@ -556,8 +556,8 @@ importers:
         specifier: 12.0.3
         version: 12.0.3
       nock:
-        specifier: 15.0.6
-        version: 15.0.6(supports-color@8.1.1)
+        specifier: 15.0.7
+        version: 15.0.7(supports-color@8.1.1)
       should:
         specifier: 13.2.3
         version: 13.2.3
@@ -1528,8 +1528,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@mswjs/interceptors@0.45.13':
-    resolution: {integrity: sha512-qwcv/jg8VQjFnaJ/Psicgvc9mUdb66npi322fpEVPCG9uPYojC13Zw7LHvGhz4Ysb73JB08Kau/WgJk3SDklBA==}
+  '@mswjs/interceptors@0.45.14':
+    resolution: {integrity: sha512-2y8lEnhEKzgxSoALB7ibIPpUJ68YqWmvGjYO2D6Z4dAmMAr7kG9Poh6HiW1poT+okHGSr6LgsbqO8rDDH7MsSg==}
     engines: {node: '>=22'}
 
   '@napi-rs/wasm-runtime@0.2.4':
@@ -3904,8 +3904,8 @@ packages:
   neo-async@2.6.2:
     resolution: {integrity: sha512-Yd3UES5mWCSqR+qNT93S3UoYUkqAZ9lLg8a7g9rimsWmYGK8cVToA4/sF3RrshdyV3sAGMXVUmpMYOw+dLpOuw==}
 
-  nock@15.0.6:
-    resolution: {integrity: sha512-eyOJ1wemcgJZ+PQC3lecfF3gQc2SAmGlQ4mHGfFXcOa/+7v0qjnX+ft/NV2F+4vCwzkXZqik3gS6ZIjh+QcigQ==}
+  nock@15.0.7:
+    resolution: {integrity: sha512-BH7UHCRo/zHX0PT0oyz6RH0KZwkYo6TiSF5eJ3gg8lrvtSW6aKiNAXTmWUbHxmjMfvvrTT0ygl7/WM15XoAthg==}
     engines: {node: '>=22.20.0'}
 
   node-addon-api@4.3.0:
@@ -6148,7 +6148,7 @@ snapshots:
   '@msgpackr-extract/msgpackr-extract-win32-x64@3.0.7':
     optional: true
 
-  '@mswjs/interceptors@0.45.13(supports-color@8.1.1)':
+  '@mswjs/interceptors@0.45.14(supports-color@8.1.1)':
     dependencies:
       '@open-draft/until': 3.0.1
       '@types/debug': 4.1.13
@@ -8901,9 +8901,9 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  nock@15.0.6(supports-color@8.1.1):
+  nock@15.0.7(supports-color@8.1.1):
     dependencies:
-      '@mswjs/interceptors': 0.45.13(supports-color@8.1.1)
+      '@mswjs/interceptors': 0.45.14(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
