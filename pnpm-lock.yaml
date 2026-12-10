@@ -568,8 +568,8 @@ importers:
   packages/schema-org:
     dependencies:
       glob:
-        specifier: 15.0.0
-        version: 15.0.0
+        specifier: 15.0.2
+        version: 15.0.2
       handlebars:
         specifier: 4.7.10
         version: 4.7.10
@@ -3122,8 +3122,8 @@ packages:
     resolution: {integrity: sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==}
     engines: {node: 18 || 20 || >=22}
 
-  glob@15.0.0:
-    resolution: {integrity: sha512-tiRK5MxAsWTadBLU7T3r2hanLM785BdqH9cfQ9wSTQNU+yULR5gTNiHjB1jpp88qIbX1U+rdrCUXhNv9A2G91g==}
+  glob@15.0.2:
+    resolution: {integrity: sha512-/1BMdVXr0J+N1dQKcx8Nj7gHaJxXNAGwlqzrXigELQiILxcVpA40s7UhFB42DBafzHnqOZTPJ955/Gf308xKjA==}
     engines: {node: 20 || >=22}
 
   glob@5.0.15:
@@ -3906,6 +3906,10 @@ packages:
   minimatch@10.2.6:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
+
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+    engines: {node: 20 || >=22}
 
   minimatch@11.0.8:
     resolution: {integrity: sha512-nFQuYSTVrGvysVBps5Ih+0BdnYFN/Cj3C816r6+p7yK+FHrVLGE4O4N9AFwykrlNlvM2HYt+Rad1Uiro6h88Ig==}
@@ -7979,9 +7983,9 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 3.0.0
 
-  glob@15.0.0:
+  glob@15.0.2:
     dependencies:
-      minimatch: 11.0.9
+      minimatch: 11.0.10
       path-scurry: 4.1.0
 
   glob@5.0.15:
@@ -8941,6 +8945,11 @@ snapshots:
 
   minimatch@10.2.6:
     dependencies:
+      brace-expansion: 5.1.0
+
+  minimatch@11.0.10:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.1.0
 
   minimatch@11.0.8:
