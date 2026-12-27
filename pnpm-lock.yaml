@@ -195,8 +195,8 @@ importers:
         specifier: 9.39.5
         version: 9.39.5
       '@nx/js':
-        specifier: 24.2.0
-        version: 24.2.0(@babel/traverse@7.29.20(supports-color@8.1.1))(nx@24.2.0(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
+        specifier: 24.2.1
+        version: 24.2.1(@babel/traverse@7.29.20(supports-color@8.1.1))(nx@24.2.1(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
       '@typescript-eslint/eslint-plugin':
         specifier: 8.76.0
         version: 8.76.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
@@ -219,8 +219,8 @@ importers:
         specifier: 12.0.3
         version: 12.0.3
       nx:
-        specifier: 24.2.0
-        version: 24.2.0(typescript@5.9.3)
+        specifier: 24.2.1
+        version: 24.2.1(typescript@5.9.3)
       should:
         specifier: 13.2.3
         version: 13.2.3
@@ -1622,16 +1622,16 @@ packages:
   '@nicolo-ribaudo/chokidar-2@2.1.8-no-fsevents.3':
     resolution: {integrity: sha512-s88O1aVtXftvp5bCPB7WnmXc5IwOZZ7YPuwNPt+GtOOXpPvad1LfbmjYv+qII7zP6RU2QGnqve27dnLycEnyEQ==}
 
-  '@nx/devkit@24.2.0':
-    resolution: {integrity: sha512-fp+a0CycHly9bfj3ZAlAHUZAGconiE5dVB+WbzG6eo8AHXmKt8JJL9JOODxdDGylYv4nliJn/rqe+Djfjb0Mow==}
+  '@nx/devkit@24.2.1':
+    resolution: {integrity: sha512-i+Orxs5AFmweORmI10fk01dkzqdtl9krzQhmxyMZQosEQkccBXyumf0VtIXExgkP/hSe325c3ssYQY3bUwSDXQ==}
     peerDependencies:
       nx: '>= 23 <= 25 || ^24.2.0-0'
 
-  '@nx/js@24.2.0':
-    resolution: {integrity: sha512-Ep3YqbWQNCGZgQks7tOQvQZPOLIa6v3q8Gv+yUolgZWnBRx+/Z5kysuaWEFEsWmuTTh7Es/DjgQOkSCLiVniKA==}
+  '@nx/js@24.2.1':
+    resolution: {integrity: sha512-q6APqxY2exxhA2OJg9Hn14B7V02TFXvt4jj7tKUCGDrYmve5FsR+2T5HQFNuUspjzT/E6k4d0iyxGnuZuKSyHw==}
     peerDependencies:
       '@swc/cli': '>=0.6.0 <0.9.0'
-      nx: 24.2.0
+      nx: 24.2.1
       typescript: ^5.9.0 || ^6.0.0
       verdaccio: ^6.0.5 || ^7.0.0
     peerDependenciesMeta:
@@ -1644,62 +1644,62 @@ packages:
       verdaccio:
         optional: true
 
-  '@nx/nx-darwin-arm64@24.2.0':
-    resolution: {integrity: sha512-bSsuadwYivGI7FckWvuZXvJjcl1ir93NFs6NO5s37qxaSW+VZM42nPNI0chkprg5RQImEgIl4W74FD/zvi/W6g==}
+  '@nx/nx-darwin-arm64@24.2.1':
+    resolution: {integrity: sha512-BjcFVTEY+oxLek45dM018UWoqpTnXQSmLmcyK3lVODKMlod4DmhKsDLyBcwlNMSgrKngqx1nKVITp4p6ND1mFg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@nx/nx-darwin-x64@24.2.0':
-    resolution: {integrity: sha512-hcMORyHv71cLAULcDoa1vUZ66cOUFZnXE0VDjZN3dP2QoENkKXUCtWQtzGlZgh8tGEOEqBRHNrBhpAdZj+ZgNw==}
+  '@nx/nx-darwin-x64@24.2.1':
+    resolution: {integrity: sha512-uqm2WDjSBNfFfCVixbCCem5ywGoy+8BTxOUxXFgQILulIp4Y8HjId+fMH2kqZCr+l2rYrSIp+4lV6IoXHemtnw==}
     cpu: [x64]
     os: [darwin]
 
-  '@nx/nx-freebsd-x64@24.2.0':
-    resolution: {integrity: sha512-+FOLejRvjM+X9/2MQ8lun6xs3feP0/qjNFea4xMJM2r1coRA9vIgnxCVOwXsMLN770t0p2ghR45msDkBYTYEHg==}
+  '@nx/nx-freebsd-x64@24.2.1':
+    resolution: {integrity: sha512-qSt9nTyOpaF/oSKwDmrLbWxud3Ck9tqFx2KhyBI+LQ7c6m1jZm+Y5H+Tiu5dBhb5KqKryVQPkXjs6o4Uws/uoQ==}
     cpu: [x64]
     os: [freebsd]
 
-  '@nx/nx-linux-arm-gnueabihf@24.2.0':
-    resolution: {integrity: sha512-TbWoLULXED9uwElEwyht6M1yzp0qf0bAAJr+2XgYgXNhKfPJNe2urhWThOsUUpPsU7nKS9yScR4/no4IJ9y2mA==}
+  '@nx/nx-linux-arm-gnueabihf@24.2.1':
+    resolution: {integrity: sha512-XpvPZtWQVFMZsmnegOUHqnmsZdMyVrpHNpFQ+GpvKO+dtEwE2fg37dr8MymHe4xrlFHD5XRcEvl+w74u2x35Gg==}
     cpu: [arm]
     os: [linux]
 
-  '@nx/nx-linux-arm64-gnu@24.2.0':
-    resolution: {integrity: sha512-3nqZ5Gw6ZesghF3Dzf1gUwqdvO3uoXqNIvEPVtm8sXevCdsVcvJNJFy99o8m7o5lIsFx8p3LVvvn5xHldxpihQ==}
+  '@nx/nx-linux-arm64-gnu@24.2.1':
+    resolution: {integrity: sha512-4KEJvbvQ04XhsQz8OVTB7AT/ufK3jnjlcOQgPqtC6vPYlSoAxVkAxRcK7FYc2TFKdxlhHUOkriKmNgCmWFzKvA==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@nx/nx-linux-arm64-musl@24.2.0':
-    resolution: {integrity: sha512-0cKAQlYfasSkbxdlBp+7sv3EexCvEWYxACaSN1vQmjamrLevwObETxhaLotMZt53ArWT3URf4c+owerrwDxFQA==}
+  '@nx/nx-linux-arm64-musl@24.2.1':
+    resolution: {integrity: sha512-w9kJsfVJHfI0HZHaZSeyWAjNh86F2A67leLGLLgAmx1bCeKYM1exBfa/9Vdp1TQB1hM2c5She6/lCLSb3nUsTg==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@nx/nx-linux-x64-gnu@24.2.0':
-    resolution: {integrity: sha512-OejPPNB413TZBYTHA9QiK7YcC+wiTPvZu5coKqkb/4sUw7KUSp+lQhiWbGgzj3D48kX1IEKsEskWlZS6PKyLFQ==}
+  '@nx/nx-linux-x64-gnu@24.2.1':
+    resolution: {integrity: sha512-vV+4ZL3r5oEqIIW2VIqHfMWl5lgeG4fga/UbVtSo/xY/ZXwl5mqADINGxKiheP/Zzxt71LGiTpz70Azf0f250A==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@nx/nx-linux-x64-musl@24.2.0':
-    resolution: {integrity: sha512-2G9ZOQKV+6iT4cTwepU+AXnFoeHo3ZeTZewsLFBhP+xQRBkAOnmJEye6rrybGlLYpLcF1WiXXgERee9iLX3R4Q==}
+  '@nx/nx-linux-x64-musl@24.2.1':
+    resolution: {integrity: sha512-fFM6JXL8WqH3wbeORcR2s3l3o5+YRk90mUz+wbbYjQ2Ky68nC4Rtj+NNlhYGOoluuYzhjPMc0Rcq8ObiEkGGYw==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@nx/nx-win32-arm64-msvc@24.2.0':
-    resolution: {integrity: sha512-x2H2V0cvT+W8YkrMRNQ8QsE0DUIOyu3/k023MfLshTSbrp7vwN4TBCgMPA1ZPTJu8xiEMSfM4GEyWky+HkXjhg==}
+  '@nx/nx-win32-arm64-msvc@24.2.1':
+    resolution: {integrity: sha512-7Ix0fTP/rLEYlSAwLUVyIurre+oOG8eyWk9gzHSh5Yvv7aGMzNwLE2Zr66cqec9coVG2fF14SIyvxXsyh81QDw==}
     cpu: [arm64]
     os: [win32]
 
-  '@nx/nx-win32-x64-msvc@24.2.0':
-    resolution: {integrity: sha512-AvQPEHDDsGe8yQVAzS2H0QRFjrhCMA9dYEAc43S9HwrbYIF7ZRv/bR/tnn1xV+0EP0QPBIXdAOAcgxy5ye6GEQ==}
+  '@nx/nx-win32-x64-msvc@24.2.1':
+    resolution: {integrity: sha512-KtU/qtwkC64z/7nufrVdkW6NK4c0HYb3J4FPXRdiz2k5nIzzkVz0HKjD5cPjFc7x0XwwEkasPQNFYnwDRdlQKQ==}
     cpu: [x64]
     os: [win32]
 
-  '@nx/workspace@24.2.0':
-    resolution: {integrity: sha512-nlvljMBu5X7oK5SINTExXQ/Imf/rX70j9wW558crSh7ZgS5yMtb/WY8kYLK4sFDsvJfYdPgI8SqSTTucBPZs+g==}
+  '@nx/workspace@24.2.1':
+    resolution: {integrity: sha512-uYuXTLm4pUPTsRE9CE39hb6BqGtwt9VD3X9YFO0fS4TRQlSIsmZTg0Gg9fIBrfatjPmsSuvmEP9BfmkNBDzBOQ==}
 
   '@open-draft/until@3.0.1':
     resolution: {integrity: sha512-s7/9ELP4aP9YZtW7RJaa0Xf3RISaRH9+EFN18FtykJYRHGNrl8f9ymvoNXzjhrjmftFvkQudtuDU9RYhk0xs3A==}
@@ -4044,8 +4044,8 @@ packages:
   nth-check@2.1.1:
     resolution: {integrity: sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w==}
 
-  nx@24.2.0:
-    resolution: {integrity: sha512-mlCNEYeuH3UCxYgDzsehTkUZkoyqAuuG1+vk6CQooMj8IhOqZk63n/kwRS7oNNVMZanbCJ+pnQ9/z/WaHLXmkA==}
+  nx@24.2.1:
+    resolution: {integrity: sha512-iFJG6y3VMOceZeVaSQpf5AXYLy1VhfcO1zE50pfxsafKMw7l0/1bVV8aeODThtp4RDxHU3oWen0A7EW3koS1fQ==}
     hasBin: true
     peerDependencies:
       '@swc-node/register': ^1.11.1
@@ -6325,17 +6325,17 @@ snapshots:
   '@nicolo-ribaudo/chokidar-2@2.1.8-no-fsevents.3':
     optional: true
 
-  '@nx/devkit@24.2.0(nx@24.2.0(typescript@5.9.3))':
+  '@nx/devkit@24.2.1(nx@24.2.1(typescript@5.9.3))':
     dependencies:
       ejs: 5.0.1
       esquery: 1.7.0
       minimatch: 11.0.8
-      nx: 24.2.0(typescript@5.9.3)
+      nx: 24.2.1(typescript@5.9.3)
       semver: 7.8.6
       tslib: 2.9.1
       yargs-parser: 21.1.1
 
-  '@nx/js@24.2.0(@babel/traverse@7.29.20(supports-color@8.1.1))(nx@24.2.0(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)':
+  '@nx/js@24.2.1(@babel/traverse@7.29.20(supports-color@8.1.1))(nx@24.2.1(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/plugin-proposal-decorators': 7.29.7(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
@@ -6347,8 +6347,8 @@ snapshots:
       '@babel/preset-env': 7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/preset-typescript': 7.29.7(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/runtime': 7.29.15
-      '@nx/devkit': 24.2.0(nx@24.2.0(typescript@5.9.3))
-      '@nx/workspace': 24.2.0(typescript@5.9.3)
+      '@nx/devkit': 24.2.1(nx@24.2.1(typescript@5.9.3))
+      '@nx/workspace': 24.2.1(typescript@5.9.3)
       '@zkochan/js-yaml': 0.0.7
       babel-plugin-const-enum: 1.2.0(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       babel-plugin-macros: 3.1.0
@@ -6367,7 +6367,7 @@ snapshots:
       tinyglobby: 0.2.17
       tslib: 2.9.1
     optionalDependencies:
-      nx: 24.2.0(typescript@5.9.3)
+      nx: 24.2.1(typescript@5.9.3)
       typescript: 5.9.3
     transitivePeerDependencies:
       - '@babel/traverse'
@@ -6375,42 +6375,42 @@ snapshots:
       - '@swc/core'
       - supports-color
 
-  '@nx/nx-darwin-arm64@24.2.0':
+  '@nx/nx-darwin-arm64@24.2.1':
     optional: true
 
-  '@nx/nx-darwin-x64@24.2.0':
+  '@nx/nx-darwin-x64@24.2.1':
     optional: true
 
-  '@nx/nx-freebsd-x64@24.2.0':
+  '@nx/nx-freebsd-x64@24.2.1':
     optional: true
 
-  '@nx/nx-linux-arm-gnueabihf@24.2.0':
+  '@nx/nx-linux-arm-gnueabihf@24.2.1':
     optional: true
 
-  '@nx/nx-linux-arm64-gnu@24.2.0':
+  '@nx/nx-linux-arm64-gnu@24.2.1':
     optional: true
 
-  '@nx/nx-linux-arm64-musl@24.2.0':
+  '@nx/nx-linux-arm64-musl@24.2.1':
     optional: true
 
-  '@nx/nx-linux-x64-gnu@24.2.0':
+  '@nx/nx-linux-x64-gnu@24.2.1':
     optional: true
 
-  '@nx/nx-linux-x64-musl@24.2.0':
+  '@nx/nx-linux-x64-musl@24.2.1':
     optional: true
 
-  '@nx/nx-win32-arm64-msvc@24.2.0':
+  '@nx/nx-win32-arm64-msvc@24.2.1':
     optional: true
 
-  '@nx/nx-win32-x64-msvc@24.2.0':
+  '@nx/nx-win32-x64-msvc@24.2.1':
     optional: true
 
-  '@nx/workspace@24.2.0(typescript@5.9.3)':
+  '@nx/workspace@24.2.1(typescript@5.9.3)':
     dependencies:
-      '@nx/devkit': 24.2.0(nx@24.2.0(typescript@5.9.3))
+      '@nx/devkit': 24.2.1(nx@24.2.1(typescript@5.9.3))
       '@zkochan/js-yaml': 0.0.7
       chalk: 4.1.2
-      nx: 24.2.0(typescript@5.9.3)
+      nx: 24.2.1(typescript@5.9.3)
       picomatch: 4.0.7
       semver: 7.8.6
       tslib: 2.9.1
@@ -9113,7 +9113,7 @@ snapshots:
     dependencies:
       boolbase: 1.0.0
 
-  nx@24.2.0(typescript@5.9.3):
+  nx@24.2.1(typescript@5.9.3):
     dependencies:
       '@clack/core': 1.4.3
       '@clack/prompts': 1.7.0
@@ -9190,16 +9190,16 @@ snapshots:
       yargs: 17.7.2
       yargs-parser: 21.1.1
     optionalDependencies:
-      '@nx/nx-darwin-arm64': 24.2.0
-      '@nx/nx-darwin-x64': 24.2.0
-      '@nx/nx-freebsd-x64': 24.2.0
-      '@nx/nx-linux-arm-gnueabihf': 24.2.0
-      '@nx/nx-linux-arm64-gnu': 24.2.0
-      '@nx/nx-linux-arm64-musl': 24.2.0
-      '@nx/nx-linux-x64-gnu': 24.2.0
-      '@nx/nx-linux-x64-musl': 24.2.0
-      '@nx/nx-win32-arm64-msvc': 24.2.0
-      '@nx/nx-win32-x64-msvc': 24.2.0
+      '@nx/nx-darwin-arm64': 24.2.1
+      '@nx/nx-darwin-x64': 24.2.1
+      '@nx/nx-freebsd-x64': 24.2.1
+      '@nx/nx-linux-arm-gnueabihf': 24.2.1
+      '@nx/nx-linux-arm64-gnu': 24.2.1
+      '@nx/nx-linux-arm64-musl': 24.2.1
+      '@nx/nx-linux-x64-gnu': 24.2.1
+      '@nx/nx-linux-x64-musl': 24.2.1
+      '@nx/nx-win32-arm64-msvc': 24.2.1
+      '@nx/nx-win32-x64-msvc': 24.2.1
       typescript: 5.9.3
 
   object-assign@4.1.1: {}
