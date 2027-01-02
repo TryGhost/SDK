@@ -58,41 +58,110 @@ function stripTags(text) {
 // removes <script> and <style> elements together with their contents,
 // which are not visible to a reader. Visible code samples in <pre> or <code> are kept.
 // An element without a closing tag is left alone, so the tags are still stripped as before.
+//
+// The contents of <script> and <style> are raw text, so a `<` inside them, as in `a<b`,
+// does not start a tag. The closing tag is therefore searched for in the source itself,
+// instead of among the tags found by findTags. Tags inside an HTML comment are ignored.
 const hiddenOpenPattern = /^<\s*(script|style)(?=[\s/>])/i;
 const hiddenClosePattern = /^<\s*\/\s*(script|style)(?=[\s/>])/i;
+const commentOpenPattern = /^<!--/;
+
+// returns the position after the `>` that ends the tag starting at `start`, or -1
+function findTagEnd(text, start) {
+    let position = start + 1;
+
+    while (position < text.length) {
+        const character = text.charAt(position);
+
+        if (character === '>') {
+            return position + 1;
+        }
+
+        if (character === '"' || character === '\'') {
+            const closingQuote = text.indexOf(character, position + 1);
+
+            if (closingQuote === -1) {
+                return -1;
+            }
+
+            position = closingQuote + 1;
+        } else {
+            position += 1;
+        }
+    }
+
+    return -1;
+}
+
+// returns the end of the closing tag for `name` at or after `from`, or -1 when there is none
+function findHiddenClose(text, from, name) {
+    let start = text.indexOf('<', from);
+
+    while (start !== -1) {
+        const closing = hiddenClosePattern.exec(text.slice(start, start + name.length + 8));
+
+        if (closing && closing[1].toLowerCase() === name) {
+            const end = findTagEnd(text, start);
+
+            // a closing tag without `>` is not a complete tag
+            return end;
+        }
+
+        start = text.indexOf('<', start + 1);
+    }
+
+    return -1;
+}
 
 function dropHiddenElements(text) {
     const tags = findTags(text, '<');
     let stripped = '';
     let position = 0;
     let index = 0;
+    let commentEnd = 0;
     const noLaterClose = {script: false, style: false};
+    let noLaterCommentEnd = false;
 
     while (index < tags.length) {
         const tag = tags[index];
-        const opening = hiddenOpenPattern.exec(text.slice(tag.start, tag.end));
+
+        // skip tags that are inside an HTML comment
+        if (tag.start < commentEnd) {
+            index += 1;
+            continue;
+        }
+
+        const tagText = text.slice(tag.start, tag.end);
+
+        if (!noLaterCommentEnd && commentOpenPattern.test(tagText)) {
+            const end = text.indexOf('-->', tag.start + 4);
+
+            if (end === -1) {
+                noLaterCommentEnd = true;
+            } else {
+                commentEnd = end + 3;
+                index += 1;
+                continue;
+            }
+        }
+
+        const opening = hiddenOpenPattern.exec(tagText);
 
         if (opening) {
             const name = opening[1].toLowerCase();
 
             if (!noLaterClose[name]) {
-                let closeIndex = -1;
+                const closeEnd = findHiddenClose(text, tag.end, name);
 
-                for (let next = index + 1; next < tags.length; next += 1) {
-                    const closing = hiddenClosePattern.exec(text.slice(tags[next].start, tags[next].end));
-
-                    if (closing && closing[1].toLowerCase() === name) {
-                        closeIndex = next;
-                        break;
-                    }
-                }
-
-                if (closeIndex === -1) {
+                if (closeEnd === -1) {
                     noLaterClose[name] = true;
                 } else {
                     stripped += text.slice(position, tag.start) + ' ';
-                    position = tags[closeIndex].end;
-                    index = closeIndex + 1;
+                    position = closeEnd;
+                    index += 1;
+                    while (index < tags.length && tags[index].start < closeEnd) {
+                        index += 1;
+                    }
                     continue;
                 }
             }
