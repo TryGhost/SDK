@@ -37,7 +37,7 @@
     "sinon": "22.1.0"
   },
   "dependencies": {
-    "@gatsbyjs/reach-router": "2.0.1",
+    "@gatsbyjs/reach-router": "2.0.2",
     "@tryghost/helpers": "^1.1.112",
     "gatsby-link": "5.16.1",
     "prop-types": "15.8.1"
