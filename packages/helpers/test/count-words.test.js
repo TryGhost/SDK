@@ -103,4 +103,20 @@ describe('Word Count', function () {
         helperUtils.countWords('<pre><code>const answer = 42;</code></pre>').should.equal(3);
         helperUtils.countWords('<p>before</p><pre><code>function greet() { return 1; }</code></pre><p>after</p>').should.equal(6);
     });
+
+    it('[success] finds the closing script tag even when the script contains a less-than sign', function () {
+        helperUtils.countWords('<script>if(a<b){hidden()}</script><p>visible prose between scripts</p><script>x()</script>').should.equal(4);
+        helperUtils.countWords('<p>one two</p><script>for(i=0;i<n;i++){hidden words here}</script><p>three four</p>').should.equal(4);
+        helperUtils.countWords('<p>one two</p><style>.a<b { color: red; }</style><p>three four</p>').should.equal(4);
+    });
+
+    it('[success] ignores a script tag that is inside an HTML comment', function () {
+        helperUtils.countWords('<!-- <div> <script> --> <p>one two three</p><script>finish();</script>').should.equal(3);
+        helperUtils.countWords('<!-- <style> --> <p>one two three</p><style>.hidden { color: red; }</style>').should.equal(3);
+    });
+
+    it('[success] leaves an unclosed style or script counted', function () {
+        helperUtils.countWords('<p>one two</p><script>hidden words here').should.equal(5);
+        helperUtils.countWords('<p>one two</p><style>hidden words here').should.equal(5);
+    });
 });
