@@ -73,4 +73,13 @@ describe('readingMinutes util', function () {
         // Adding the 12 additional seconds for the image results in a readng time of over 1.5 minutes, rounded to 2
         result.should.equal(2);
     });
+
+    it('does not inflate reading time with hidden style or script contents', function () {
+        const prose = '<p>' + 'word '.repeat(275) + '</p>';
+        const hidden = '/* ' + 'word '.repeat(2750) + '*/';
+
+        readingMinutes(prose).should.equal(1);
+        readingMinutes(prose + '<style>' + hidden + '</style>').should.equal(1);
+        readingMinutes(prose + '<script>' + hidden + '</script>').should.equal(1);
+    });
 });
