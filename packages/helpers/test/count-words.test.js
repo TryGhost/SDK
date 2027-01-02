@@ -90,4 +90,17 @@ describe('Word Count', function () {
             helperUtils.countWords({string: 5});
         }).should.throw(TypeError);
     });
+
+    it('[success] does not count CSS or JavaScript inside style and script elements', function () {
+        helperUtils.countWords('<p>one two three</p><style>hidden css words here</style>').should.equal(3);
+        helperUtils.countWords('<p>one two three</p><script>hidden js words here</script>').should.equal(3);
+        helperUtils.countWords('<p>one two three</p><STYLE>.a { color: red; }</STYLE>').should.equal(3);
+        helperUtils.countWords('<p>one two three</p><script type="text/javascript">var hidden = true;</script>').should.equal(3);
+        helperUtils.countWords('hello<style>ignored words</style>world').should.equal(2);
+    });
+
+    it('[success] still counts visible code samples in pre and code', function () {
+        helperUtils.countWords('<pre><code>const answer = 42;</code></pre>').should.equal(3);
+        helperUtils.countWords('<p>before</p><pre><code>function greet() { return 1; }</code></pre><p>after</p>').should.equal(6);
+    });
 });
